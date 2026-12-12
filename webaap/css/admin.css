@@ -1,0 +1,30 @@
+.admin-app { display: flex; min-height: 100vh; background: #0a0a0a; color: #f0f0f0; font-family: Inter, sans-serif; }
+.admin-side {
+  width: 200px; background: #121212; border-right: 1px solid #2a2a2a;
+  padding: 16px 10px; display: flex; flex-direction: column; gap: 4px;
+}
+.admin-brand { font-weight: 700; color: #d4af37; padding: 10px 12px; margin-bottom: 12px; }
+.admin-nav {
+  text-align: left; background: transparent; border: none; color: #aaa;
+  padding: 10px 12px; border-radius: 8px; cursor: pointer; font-size: 13px; text-decoration: none;
+}
+.admin-nav:hover, .admin-nav.active { background: rgba(212,175,55,0.12); color: #d4af37; }
+.admin-main { flex: 1; padding: 24px; overflow: auto; }
+.admin-gate {
+  max-width: 360px; margin: 80px auto; background: #141414; border: 1px solid #2a2a2a;
+  border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 10px;
+}
+.admin-gate input {
+  padding: 10px 12px; border-radius: 8px; border: 1px solid #2a2a2a; background: #1a1a1a; color: #fff;
+}
+.admin-table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 12px; }
+.admin-table th, .admin-table td { border-bottom: 1px solid #2a2a2a; padding: 10px 8px; text-align: left; }
+.admin-table th { color: #888; font-weight: 500; font-size: 11px; }
+.admin-table input { width: 80px; background: #1a1a1a; border: 1px solid #333; color: #fff; padding: 4px 6px; border-radius: 4px; }
+.stat-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.stat-pill {
+  background: #1a1a1a; border: 1px solid #2a2a2a; border-radius: 12px; padding: 16px 20px; min-width: 120px;
+}
+.stat-pill b { display: block; font-size: 24px; color: #f5d76e; }
+.stat-pill span { font-size: 12px; color: #888; }
+.auth-error { color: #e74c3c; font-size: 13px; }
