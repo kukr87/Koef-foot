@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Favourite — Админ</title>
+  <link rel="stylesheet" href="/css/style.css?v=1.0" />
+  <link rel="stylesheet" href="/css/admin.css?v=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="admin-app">
+    <aside class="admin-side">
+      <div class="admin-brand">F · Admin</div>
+      <button class="admin-nav active" data-sec="stats">Обзор</button>
+      <button class="admin-nav" data-sec="users">Пользователи</button>
+      <button class="admin-nav" data-sec="clubs">Клубы</button>
+      <button class="admin-nav" data-sec="players">Игроки</button>
+      <a class="admin-nav" href="/">← К сайту</a>
+      <button class="admin-nav" id="btn-logout">Выйти</button>
+    </aside>
+    <main class="admin-main">
+      <div id="admin-gate" class="admin-gate">
+        <h2>Вход в админку</h2>
+        <p>Только аккаунт с правами администратора</p>
+        <input type="email" id="adm-email" placeholder="Email админа" />
+        <input type="password" id="adm-pass" placeholder="Пароль" />
+        <button class="btn btn-primary" id="adm-login">Войти</button>
+        <p class="auth-error" id="adm-err"></p>
+      </div>
+      <div id="admin-content" style="display:none">
+        <h1 id="sec-title">Обзор</h1>
+        <div id="sec-body"></div>
+      </div>
+    </main>
+  </div>
+  <script src="/js/admin.js?v=1.0"></script>
+</body>
+</html>
