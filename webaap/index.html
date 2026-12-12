@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Favourite — Football Manager</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="css/style.css?v=1.0.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <header class="top-bar">
+            <div class="top-left">
+                <div class="club-logo">F</div>
+                <div class="club-info">
+                    <div class="club-name">Favourite FC</div>
+                    <div class="club-meta" id="club-meta">Дивизион 1 • Сезон 1</div>
+                </div>
+            </div>
+            <div class="top-right">
+                <div class="balance">
+                    <span class="gold-icon">◆</span>
+                    <span id="balance">12 450 000</span>
+                </div>
+                <button class="btn-icon" id="btn-profile" title="Profile">👤</button>
+            </div>
+        </header>
+
+        <div class="main-layout">
+            <nav class="sidebar" id="sidebar">
+                <!-- filled by JS for i18n -->
+            </nav>
+            <main class="content" id="content"></main>
+        </div>
+    </div>
+    <script src="js/app.js?v=1.0.0"></script>
+    <script>/* auth checked inside app.js */</script>
+</body>
+</html>
